@@ -26,8 +26,8 @@ message PointFeatures {
     required double latitude = 1;
     required double longitude = 2;
     required BasisOfRecord basisOfRecord = 3;
-    optional uint32 year = 4 [default = 0];
-    optional uint32 count = 5 [default = 1];
+    optional uint32 year = 4;
+    optional uint32 count = 5;
   }
 
   repeated Feature features = 1;

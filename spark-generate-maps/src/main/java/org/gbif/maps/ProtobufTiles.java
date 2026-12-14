@@ -43,6 +43,7 @@ public class ProtobufTiles implements Serializable {
               feature.setLongitude(f.getAs("lng"));
               feature.setBasisOfRecord(Feature.BasisOfRecord.valueOf(bor));
               feature.setYear(year);
+              feature.setCount(Math.toIntExact(f.<Long>getAs("occCount")));
 
               tile.addFeatures(feature.build());
               feature.clear();
